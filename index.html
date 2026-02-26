@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Disco Demo">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/device-frames.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <title>Disco Placement Demos</title>
+  <style>
+    /* Desktop responsive wrapper */
+    @media (min-width: 500px) {
+      body { background: #f0f1f3; }
+      .app {
+        border-left: 1px solid #e0e0e0;
+        border-right: 1px solid #e0e0e0;
+        box-shadow: 0 0 40px rgba(0,0,0,0.08);
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Install Banner -->
+<div class="app">
+  <div class="install-banner" id="install-banner">
+    <span>Install: tap <strong>Share</strong> → <strong>Add to Home Screen</strong></span>
+    <button id="dismiss-install">✕</button>
+  </div>
+
+  <!-- Success Toast -->
+  <div class="success-toast" id="success-toast">✓ Offer Claimed!</div>
+
+  <!-- Tab Content -->
+  <div class="tab-content">
+
+    <!-- ==================== HOME TAB ==================== -->
+    <div class="tab-panel active" id="panel-home">
+
+      <!-- Header -->
+      <div style="padding: 32px 24px 16px; text-align: center;">
+        <div class="disco-logo" style="margin-bottom: 4px;">disco</div>
+        <p class="text-sm text-secondary">Placement Demo</p>
+      </div>
+
+      <!-- Stat Ticker -->
+      <div style="overflow: hidden; padding: 8px 0; margin-bottom: 16px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+        <div class="ticker-track">
+          <span class="ticker-item"><span class="ticker-dot"></span>90% U.S. consumer reach</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>2.5x higher LTV shoppers</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>100% share of voice</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>4-8% CTR vs 0.5% avg</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>1,000+ premium advertisers</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>10-20+ sec focused attention</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="ticker-item"><span class="ticker-dot"></span>90% U.S. consumer reach</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>2.5x higher LTV shoppers</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>100% share of voice</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>4-8% CTR vs 0.5% avg</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>1,000+ premium advertisers</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>10-20+ sec focused attention</span>
+        </div>
+      </div>
+
+      <!-- Product Cards -->
+      <div style="padding: 0 16px; display: flex; flex-direction: column; gap: 12px;">
+
+        <div class="product-card" data-goto="feed">
+          <div>
+            <div class="mini-phone">
+              <div class="mini-phone-content">
+                <div class="mini-phone-bar" style="background: var(--accent-feed); width: 70%;"></div>
+                <div class="mini-phone-bar" style="background: var(--border); width: 90%;"></div>
+                <div class="mini-phone-bar" style="background: var(--border); width: 50%;"></div>
+                <div class="mini-phone-bar" style="background: var(--accent-feed); width: 80%; height: 12px; border-radius: 2px; margin-top: 4px;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="product-card-info">
+            <div class="product-card-label feed">DISCO FEED</div>
+            <div class="product-card-title">Post-Checkout Placements</div>
+            <div class="product-card-desc">Embedded offers, overlays & brand carousels on order confirmation pages</div>
+          </div>
+          <span class="product-card-arrow">›</span>
+        </div>
+
+        <div class="product-card" data-goto="beat">
+          <div>
+            <div class="mini-phone">
+              <div class="mini-phone-content">
+                <div class="mini-phone-bar" style="background: var(--accent-beat); width: 60%;"></div>
+                <div class="mini-phone-bar" style="background: var(--border); width: 80%;"></div>
+                <div class="mini-phone-bar" style="background: var(--accent-beat); width: 40%; height: 8px; border-radius: 2px;"></div>
+                <div class="mini-phone-bar" style="background: var(--border); width: 90%;"></div>
+                <div class="mini-phone-bar" style="background: #06d6a0; width: 70%; height: 6px; border-radius: 2px;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="product-card-info">
+            <div class="product-card-label beat">DISCO BEAT</div>
+            <div class="product-card-title">SaaS Platform Monetization</div>
+            <div class="product-card-desc">Monetize order tracking, delivery & booking touchpoints for SaaS partners</div>
+          </div>
+          <span class="product-card-arrow">›</span>
+        </div>
+
+        <div class="product-card" data-goto="mix">
+          <div>
+            <div class="mini-phone">
+              <div class="mini-phone-content">
+                <div class="mini-phone-bar" style="background: var(--accent-mix); width: 50%;"></div>
+                <div class="mini-phone-bar" style="background: var(--border); width: 100%;"></div>
+                <div class="mini-phone-bar" style="background: var(--border); width: 100%; height: 10px; border-radius: 2px;"></div>
+                <div class="mini-phone-bar" style="background: var(--accent-mix); width: 60%; height: 6px; border-radius: 2px;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="product-card-info">
+            <div class="product-card-label mix">DISCO MIX</div>
+            <div class="product-card-title">Enterprise Retail Media</div>
+            <div class="product-card-desc">Own your media business — direct-sold placements + marketplace fill</div>
+          </div>
+          <span class="product-card-arrow">›</span>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div style="text-align: center; padding: 32px 16px 16px;">
+        <div class="disco-logo-sm">disco</div>
+        <p class="text-xs text-secondary" style="margin-top: 4px;">disconetwork.com</p>
+      </div>
+    </div>
+
+    <!-- ==================== FEED TAB ==================== -->
+    <div class="tab-panel" id="panel-feed">
+      <div class="section-header">
+        <h2>Disco Feed</h2>
+        <p>Post-checkout ad placements</p>
+      </div>
+
+      <!-- Sub Navigation -->
+      <div class="sub-nav">
+        <button class="sub-nav-pill active" data-feed="multi">Multi-Offer</button>
+        <button class="sub-nav-pill" data-feed="single">Single Offer</button>
+        <button class="sub-nav-pill" data-feed="overlay">Overlay</button>
+      </div>
+
+      <!-- Feed Screen: Multi-Offer Embed -->
+      <div class="feed-screen" data-feed="multi" style="display: block;">
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content">
+              <div class="retailer-header">
+                <span class="retailer-name">Comfrt</span>
+                <span class="retailer-meta">$90.00</span>
+              </div>
+              <div class="order-confirm">
+                <div class="order-icon">✓</div>
+                <div class="order-number">Order #1732297919090</div>
+                <div class="order-thanks">Thank you, Aryan!</div>
+              </div>
+              <div class="phone-divider"></div>
+
+              <!-- Offer Card -->
+              <div style="padding: 8px 14px 0;">
+                <div style="font-size: 12px; font-weight: 600; color: var(--text-secondary); margin-bottom: 4px;">Special offers just for you</div>
+                <div style="font-size: 10px; color: var(--text-tertiary); margin-bottom: 8px;">As a thank you for your recent purchase.</div>
+              </div>
+              <div class="offer-card" id="feed-offer-card" style="transition: opacity 0.2s, transform 0.2s;">
+                <div class="offer-card-image" style="background: #2c3e50; color: #fff;">melin</div>
+                <div class="offer-card-body">
+                  <div class="offer-card-brand">melin</div>
+                  <div class="offer-card-title">Premium Headwear</div>
+                  <div class="offer-card-desc">10% off On Your First Purchase</div>
+                  <button class="offer-card-cta btn-claim" style="background: var(--text-primary); color: #fff;">Claim Offer</button>
+                </div>
+              </div>
+
+              <div style="padding: 0 14px;">
+                <button class="next-offer-btn" style="width: 100%; padding: 8px; border: 1px solid var(--border); border-radius: 6px; background: none; font-size: 12px; color: var(--text-secondary); cursor: pointer; margin-bottom: 12px;">Next Offer →</button>
+              </div>
+
+              <div class="phone-divider"></div>
+
+              <!-- Brand Carousel -->
+              <div class="brand-carousel">
+                <div class="brand-carousel-title">Trending brands we think you'll love</div>
+                <div class="brand-carousel-items">
+                  <div><div class="brand-circle" style="background: #f8f0e3;">Rakuten</div></div>
+                  <div><div class="brand-circle" style="background: #e8f5e9;">Fetch</div></div>
+                  <div><div class="brand-circle" style="background: #e3f2fd;">Capital One</div></div>
+                  <div><div class="brand-circle" style="background: #fce4ec;">Hello Fresh</div></div>
+                  <div><div class="brand-circle" style="background: #f3e5f5;">Ibotta</div></div>
+                  <div><div class="brand-circle" style="background: #e0f2f1;">Super .com</div></div>
+                </div>
+              </div>
+
+              <div class="powered-by">Powered by disco</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">
+          <span class="metric-badge green">Embedded Format</span>
+          <span style="margin-left: 4px;" class="metric-badge blue">Multi-Offer</span>
+        </div>
+      </div>
+
+      <!-- Feed Screen: Single Offer -->
+      <div class="feed-screen" data-feed="single" style="display: none;">
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content">
+              <div class="retailer-header">
+                <span class="retailer-name">Comfrt</span>
+                <span class="retailer-meta">$90.00</span>
+              </div>
+              <div class="order-confirm">
+                <div class="order-icon">✓</div>
+                <div class="order-number">Order #1732297919090</div>
+                <div class="order-thanks">Thank you, Aryan!</div>
+              </div>
+              <div class="phone-divider"></div>
+
+              <!-- Single Offer - Rakuten -->
+              <div class="offer-card">
+                <div class="offer-card-image" style="background: #e60012; color: #fff; height: 60px; font-size: 18px; font-weight: 800;">Rakuten</div>
+                <div class="offer-card-body">
+                  <div class="offer-card-title" style="font-size: 14px;">Get $30 Cash Back When You Join Rakuten!</div>
+                  <div class="offer-card-desc">Start earning while you shop! Sign up for Rakuten today and get $30 cash back on your first qualifying purchase.</div>
+                  <button class="offer-card-cta btn-claim" style="background: #e60012; color: #fff;">Save $30 now</button>
+                  <div class="offer-card-link">No thanks</div>
+                </div>
+              </div>
+
+              <div class="pagination-dots" style="padding: 4px 0;">
+                <div class="pagination-dot active"></div>
+                <div class="pagination-dot"></div>
+                <div class="pagination-dot"></div>
+              </div>
+
+              <!-- Brand Carousel -->
+              <div class="brand-carousel">
+                <div class="brand-carousel-items">
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #f8f0e3;">Rylee + Cru</div><div class="brand-circle-label">10% off</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #e8f5e9;">Once Upon a Farm</div><div class="brand-circle-label">GET 30% OFF</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #e3f2fd;">ByHeart</div><div class="brand-circle-label">20% off</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #fce4ec;">ALT.</div><div class="brand-circle-label">15% off</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #f3e5f5;">Viori</div><div class="brand-circle-label">40% OFF</div></div>
+                </div>
+              </div>
+
+              <div class="powered-by">Powered by disco</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">
+          <span class="metric-badge green">Embedded Format</span>
+          <span style="margin-left: 4px;" class="metric-badge blue">Single Offer</span>
+        </div>
+      </div>
+
+      <!-- Feed Screen: Overlay + Embed -->
+      <div class="feed-screen" data-feed="overlay" style="display: none;">
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content" style="position: relative;">
+              <div class="retailer-header">
+                <span class="retailer-name">Comfrt</span>
+                <span class="retailer-meta">$90.00</span>
+              </div>
+              <div class="order-confirm">
+                <div class="order-icon">✓</div>
+                <div class="order-number">Your order is confirmed</div>
+                <div class="order-thanks">Thank you, Aryan!</div>
+              </div>
+
+              <!-- Brand Carousel (visible after overlay dismisses) -->
+              <div class="brand-carousel" style="margin-top: 12px;">
+                <div class="brand-carousel-items">
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #1a1a2e; color: #fff;">ALT.</div><div class="brand-circle-label">20% off</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #f8f0e3;">Viori Beauty</div><div class="brand-circle-label">40% OFF</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #e8f5e9;">ACT+ Fragrances</div><div class="brand-circle-label">Explore</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #fce4ec;">Mika</div><div class="brand-circle-label">30% off</div></div>
+                </div>
+              </div>
+
+              <!-- Overlay -->
+              <div class="phone-overlay-backdrop visible" id="feed-overlay">
+                <div class="phone-overlay-card" id="overlay-offer-content">
+                  <button class="phone-overlay-close">✕</button>
+                  <div style="text-align: center; margin-bottom: 12px;">
+                    <div class="overlay-brand" style="font-size: 14px; font-weight: 700; color: #2196F3;">FreeShipping.com</div>
+                  </div>
+                  <div class="overlay-title" style="font-size: 14px; font-weight: 700; margin-bottom: 6px;">Claim $10 cash back on today's purchase!</div>
+                  <div class="overlay-desc" style="font-size: 12px; color: var(--text-secondary); margin-bottom: 12px;">Get cash back, food rebates & more.</div>
+                  <button class="offer-card-cta btn-claim" style="background: var(--cta-primary); color: #fff;">Redeem my $10</button>
+                  <div class="offer-card-link">No thanks</div>
+                  <div class="pagination-dots" id="overlay-dots" style="margin-top: 4px;">
+                    <div class="pagination-dot active overlay-dot-btn"></div>
+                    <div class="pagination-dot overlay-dot-btn"></div>
+                    <div class="pagination-dot overlay-dot-btn"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">
+          <span class="metric-badge green">Overlay + Embed</span>
+          <span style="margin-left: 4px; font-size: 12px; color: var(--text-secondary);">Tap ✕ to see carousel beneath</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== BEAT TAB ==================== -->
+    <div class="tab-panel" id="panel-beat">
+      <div class="section-header">
+        <h2>Disco Beat</h2>
+        <p>SaaS platform monetization</p>
+      </div>
+
+      <!-- Case Study Gallery -->
+      <div id="beat-gallery">
+        <div class="case-grid">
+          <div class="case-card" data-case="chicos">
+            <div class="case-card-icon">👗</div>
+            <div class="case-card-partner">Chico's</div>
+            <div class="case-card-type">KnitWell Group</div>
+            <div class="case-card-metric">13% CTR</div>
+          </div>
+          <div class="case-card" data-case="lanebryant">
+            <div class="case-card-icon">💄</div>
+            <div class="case-card-partner">Lane Bryant</div>
+            <div class="case-card-type">KnitWell Group</div>
+            <div class="case-card-metric">10% CTR</div>
+          </div>
+          <div class="case-card" data-case="gopuff">
+            <div class="case-card-icon">🚀</div>
+            <div class="case-card-partner">GoPuff</div>
+            <div class="case-card-type">Delivery Commerce</div>
+            <div class="case-card-metric">7% CTR</div>
+          </div>
+          <div class="case-card" data-case="mindbody">
+            <div class="case-card-icon">🧘</div>
+            <div class="case-card-partner">Mindbody</div>
+            <div class="case-card-type">Fitness & Wellness</div>
+            <div class="case-card-metric">4% Eng.</div>
+          </div>
+          <div class="case-card" data-case="narvar">
+            <div class="case-card-icon">📦</div>
+            <div class="case-card-partner">Backcountry</div>
+            <div class="case-card-type">Narvar Tracking</div>
+            <div class="case-card-metric">High CTR</div>
+          </div>
+          <div class="case-card" data-case="narvar-embed">
+            <div class="case-card-icon">🎁</div>
+            <div class="case-card-partner">Narvar</div>
+            <div class="case-card-type">Embedded Banner</div>
+            <div class="case-card-metric">Earned $20</div>
+          </div>
+        </div>
+
+        <!-- Touchpoint Overview -->
+        <div class="section-header" style="margin-top: 16px;">
+          <h3>Touchpoints We Monetize</h3>
+        </div>
+        <div class="touchpoint-grid" style="margin-bottom: 24px;">
+          <div class="touchpoint-item">
+            <div class="touchpoint-icon">✅</div>
+            <div class="touchpoint-label">Order Confirmation</div>
+            <div class="touchpoint-stat">Post-checkout page</div>
+          </div>
+          <div class="touchpoint-item">
+            <div class="touchpoint-icon">📬</div>
+            <div class="touchpoint-label">Shipping Confirmation</div>
+            <div class="touchpoint-stat">Shipment notification</div>
+          </div>
+          <div class="touchpoint-item">
+            <div class="touchpoint-icon">📍</div>
+            <div class="touchpoint-label">Order Tracking</div>
+            <div class="touchpoint-stat">Checked 3-4x/order</div>
+          </div>
+          <div class="touchpoint-item">
+            <div class="touchpoint-icon">🔔</div>
+            <div class="touchpoint-label">Delivery Notification</div>
+            <div class="touchpoint-stat">Final touchpoint</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---- Beat Demo: Chico's ---- -->
+      <div class="beat-demo" data-case="chicos" style="display: none;">
+        <div class="demo-header">
+          <button class="demo-back">←</button>
+          <div>
+            <div class="demo-title">Chico's</div>
+            <div class="demo-subtitle">KnitWell Group · SiriusXM Offer</div>
+          </div>
+          <span class="metric-badge green" style="margin-left: auto;">13% CTR</span>
+        </div>
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content">
+              <div class="retailer-header">
+                <span class="retailer-name" style="font-family: serif; font-style: italic;">chico's</span>
+                <span class="retailer-meta">ORDER CONFIRMATION</span>
+              </div>
+              <div class="order-confirm">
+                <div class="order-icon">✓</div>
+                <div class="order-thanks">Thank you for your order!</div>
+              </div>
+              <div class="phone-divider"></div>
+
+              <!-- SiriusXM Overlay -->
+              <div class="phone-overlay-backdrop visible" id="overlay-chicos">
+                <div class="phone-overlay-card">
+                  <button class="phone-overlay-close">✕</button>
+                  <div style="text-align: center; padding: 4px 0 8px;">
+                    <div style="font-size: 18px; font-weight: 800; color: #0000eb;">SiriusXM</div>
+                  </div>
+                  <div style="font-size: 14px; font-weight: 700; margin-bottom: 6px;">Get 3 Months of SiriusXM for Just $1!</div>
+                  <div style="font-size: 12px; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.4;">Stream music, exclusive talk, live sports, and comedy with SiriusXM.</div>
+                  <button class="offer-card-cta btn-claim" style="background: #0000eb; color: #fff;">Redeem Offer</button>
+                  <div class="offer-card-link">No Thanks</div>
+                  <div class="powered-by">Powered by disco</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">Post-purchase overlay · 13% CTR vs 2% network avg</div>
+      </div>
+
+      <!-- ---- Beat Demo: Lane Bryant ---- -->
+      <div class="beat-demo" data-case="lanebryant" style="display: none;">
+        <div class="demo-header">
+          <button class="demo-back">←</button>
+          <div>
+            <div class="demo-title">Lane Bryant</div>
+            <div class="demo-subtitle">KnitWell Group · ILIA Beauty</div>
+          </div>
+          <span class="metric-badge green" style="margin-left: auto;">10% CTR</span>
+        </div>
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content">
+              <div class="retailer-header">
+                <span class="retailer-name" style="font-weight: 400; letter-spacing: 3px; font-size: 14px;">LANE BRYANT</span>
+                <span class="retailer-meta">ORDER CONFIRMATION</span>
+              </div>
+              <div class="order-confirm">
+                <div class="order-icon">✓</div>
+                <div class="order-thanks">Order confirmed!</div>
+              </div>
+              <div class="phone-divider"></div>
+
+              <!-- ILIA Overlay -->
+              <div class="phone-overlay-backdrop visible" id="overlay-lanebryant">
+                <div class="phone-overlay-card">
+                  <button class="phone-overlay-close">✕</button>
+                  <div style="text-align: center; padding: 4px 0 8px;">
+                    <div style="font-size: 22px; font-weight: 300; letter-spacing: 6px;">ILIA</div>
+                  </div>
+                  <div style="font-size: 14px; font-weight: 700; margin-bottom: 6px;">Get 15% Off Your First ILIA Beauty Purchase!</div>
+                  <div style="font-size: 12px; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.4;">Clean, skin-first makeup that does more — ILIA blends skincare and color for a radiant, healthy glow.</div>
+                  <button class="offer-card-cta btn-claim" style="background: #1a1a2e; color: #fff;">Redeem Offer</button>
+                  <div class="offer-card-link">CLICK HERE</div>
+                  <div class="powered-by">Powered by disco</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">Post-purchase overlay · 10% CTR vs 2% network avg</div>
+      </div>
+
+      <!-- ---- Beat Demo: GoPuff ---- -->
+      <div class="beat-demo" data-case="gopuff" style="display: none;">
+        <div class="demo-header">
+          <button class="demo-back">←</button>
+          <div>
+            <div class="demo-title">GoPuff</div>
+            <div class="demo-subtitle">Delivery · Caraway Offer</div>
+          </div>
+          <span class="metric-badge green" style="margin-left: auto;">7% CTR</span>
+        </div>
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content">
+              <div class="retailer-header" style="background: #000; color: #fff;">
+                <span class="retailer-name" style="color: #00d4ff; font-weight: 800;">gopuff</span>
+                <span class="retailer-meta" style="color: rgba(255,255,255,0.6);">6:50</span>
+              </div>
+
+              <!-- Delivery tracking -->
+              <div style="padding: 10px 14px; background: #f8f9fa;">
+                <div style="font-size: 11px; color: var(--text-secondary);">1:30 - 1:42pm</div>
+                <div style="display: flex; align-items: center; gap: 6px; margin: 6px 0;">
+                  <span style="font-size: 11px;">🛒 Picking up your bag now</span>
+                  <span style="font-size: 14px;">🛍️🍕🥤🧃🍪</span>
+                </div>
+              </div>
+
+              <!-- Caraway Ad -->
+              <div class="offer-card">
+                <div class="offer-card-image" style="background: linear-gradient(135deg, #f5e6d3, #e8d5c0); height: 70px;">
+                  <span style="color: #2c1810; font-size: 12px; font-weight: 700;">🍳 Caraway</span>
+                </div>
+                <div class="offer-card-body">
+                  <div style="font-size: 13px; font-weight: 700; margin-bottom: 4px;">Cravings = Handled. Now This.</div>
+                  <div style="font-size: 11px; color: var(--text-secondary); margin-bottom: 8px;">Upgrade meal nights with stylish Caraway cookware. 20% off just for GoPuff shoppers.</div>
+                  <div style="display: flex; gap: 6px;">
+                    <button class="offer-card-cta btn-claim" style="background: #2c1810; color: #fff; flex: 1;">Claim now</button>
+                    <button class="offer-card-cta" style="background: var(--bg-secondary); color: var(--text-secondary); flex: 1; border: 1px solid var(--border);">No thanks</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Timer Bar -->
+              <div class="timer-bar">
+                <span>⏰ Hurry! Add more stuff</span>
+                <span class="timer-badge" id="gopuff-timer">2:45</span>
+              </div>
+
+              <div class="powered-by">Powered by disco</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">Delivery experience · 7% CTR · 9.4% engagement</div>
+      </div>
+
+      <!-- ---- Beat Demo: Mindbody ---- -->
+      <div class="beat-demo" data-case="mindbody" style="display: none;">
+        <div class="demo-header">
+          <button class="demo-back">←</button>
+          <div>
+            <div class="demo-title">Mindbody</div>
+            <div class="demo-subtitle">Wellness Booking · Meals Offer</div>
+          </div>
+          <span class="metric-badge green" style="margin-left: auto;">4% Eng.</span>
+        </div>
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content">
+              <!-- Booking Confirmation -->
+              <div class="booking-header">
+                <div class="booking-icon">✓</div>
+                <div class="booking-title">We've requested your appointment</div>
+                <div class="booking-service">60 minute thai massage w/ any staff</div>
+                <div class="booking-detail" style="margin-top: 6px;">Rootsology & Brews | Fort Worth, Downtown<br>Saturday, Oct 26 · 11:00am - 12:00pm PDT</div>
+              </div>
+
+              <div class="phone-divider"></div>
+
+              <!-- Offer -->
+              <div class="offer-card">
+                <div class="offer-card-body">
+                  <div style="font-size: 13px; font-weight: 700; margin-bottom: 2px;">Get 50% off clean, nutrient-dense meals!</div>
+                  <div style="font-size: 11px; color: var(--text-secondary); margin-bottom: 8px; line-height: 1.3;">Treat yourself to clean, delicious, macro-balanced, fully prepared meals with Trifecta.</div>
+                  <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: #ff6b35; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 16px;">🍎</div>
+                    <span style="font-size: 11px; color: var(--text-secondary);">made with Trifecta</span>
+                  </div>
+                  <div style="display: flex; gap: 6px;">
+                    <button class="offer-card-cta btn-claim" style="background: #ff6b35; color: #fff; flex: 1;">Yes please</button>
+                    <button class="offer-card-cta" style="background: var(--bg-secondary); color: var(--text-secondary); flex: 1; border: 1px solid var(--border);">No thanks</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Exclusive Picks Carousel -->
+              <div class="brand-carousel">
+                <div class="brand-carousel-title">✨ Exclusive picks for you</div>
+                <div class="brand-carousel-items">
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #fce4ec;">Cute Clothing</div><div class="brand-circle-label">20% off</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #e3f2fd;">Rio de Janeiro</div><div class="brand-circle-label">Explore</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #e8f5e9;">Liquid IV</div><div class="brand-circle-label">15% off</div></div>
+                  <div style="text-align: center;"><div class="brand-circle" style="background: #f3e5f5;">Calm</div><div class="brand-circle-label">30 days free</div></div>
+                </div>
+              </div>
+
+              <div style="padding: 10px 14px; display: flex; gap: 8px;">
+                <button style="flex: 1; padding: 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-primary); font-size: 11px; cursor: pointer;">📤 Share booking</button>
+                <button style="flex: 1; padding: 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-primary); font-size: 11px; cursor: pointer;">📅 Add to calendar</button>
+              </div>
+
+              <div class="powered-by">Powered by disco</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">Post-booking · 2.5% CTR · 4% engagement rate</div>
+      </div>
+
+      <!-- ---- Beat Demo: Narvar/Backcountry ---- -->
+      <div class="beat-demo" data-case="narvar" style="display: none;">
+        <div class="demo-header">
+          <button class="demo-back">←</button>
+          <div>
+            <div class="demo-title">Backcountry</div>
+            <div class="demo-subtitle">Narvar Tracking · Ollie Box</div>
+          </div>
+        </div>
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content">
+              <div class="retailer-header" style="background: var(--bg-primary);">
+                <span class="retailer-name" style="font-size: 14px;">🏔️ Backcountry</span>
+              </div>
+
+              <!-- Tracking Status -->
+              <div class="tracking-header">
+                <div style="font-size: 10px; color: var(--success); font-weight: 600; margin-bottom: 4px;">✓ You've unlocked this gift!</div>
+                <div class="tracking-status">
+                  <div class="tracking-dot"></div>
+                  <div class="tracking-line"></div>
+                  <div class="tracking-dot"></div>
+                  <div class="tracking-line"></div>
+                  <div class="tracking-dot inactive"></div>
+                  <div class="tracking-line inactive"></div>
+                  <div class="tracking-dot inactive"></div>
+                </div>
+                <div class="tracking-info">Shipped · Estimated delivery Friday</div>
+              </div>
+
+              <!-- Ollie Overlay -->
+              <div class="phone-overlay-backdrop visible" id="overlay-narvar">
+                <div class="phone-overlay-card">
+                  <button class="phone-overlay-close">✕</button>
+                  <div style="text-align: center; padding: 8px 0;">
+                    <div style="font-size: 18px; font-weight: 700; color: #2d6a4f;">🐾 Ollie</div>
+                  </div>
+                  <div style="font-size: 16px; font-weight: 700; margin-bottom: 6px;">70% OFF Your First Ollie Box</div>
+                  <div style="font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; line-height: 1.4;">Upgrade your dog's meals with Ollie's fresh, human-made food. Get 70% off your first box, plus a FREE ZippyPaws puzzle toy and beef jerky.</div>
+                  <div style="font-size: 10px; color: var(--text-tertiary); margin-bottom: 12px;">*as with other premium food, your paws appropriate.</div>
+                  <button class="offer-card-cta btn-claim" style="background: #2d6a4f; color: #fff;">Claim Now</button>
+                  <div class="offer-card-link">No thanks</div>
+                  <div class="powered-by">Powered by disco</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">Order tracking overlay · Narvar integration</div>
+      </div>
+
+      <!-- ---- Beat Demo: Narvar Embedded ---- -->
+      <div class="beat-demo" data-case="narvar-embed" style="display: none;">
+        <div class="demo-header">
+          <button class="demo-back">←</button>
+          <div>
+            <div class="demo-title">Narvar</div>
+            <div class="demo-subtitle">Embedded Banner · ShipmentsFree</div>
+          </div>
+        </div>
+        <div class="phone-wrapper">
+          <div class="phone-frame">
+            <div class="phone-content">
+              <div class="retailer-header">
+                <span class="retailer-name" style="font-size: 13px;">📦 MKT Global Mega Industries Ltd.</span>
+              </div>
+
+              <div style="padding: 10px 14px;">
+                <div style="font-size: 10px; color: var(--text-secondary); margin-bottom: 4px;">ESTIMATED DELIVERY</div>
+                <div style="font-size: 13px; font-weight: 600; margin-bottom: 2px;">On its Way</div>
+                <div style="font-size: 16px; font-weight: 700;">Thursday, Oct 30</div>
+                <div style="font-size: 11px; color: var(--text-secondary); margin-top: 6px;">LATEST UPDATE<br>Friday, October 18<br>Departed the Facility</div>
+              </div>
+
+              <div class="phone-divider"></div>
+
+              <!-- ShipmentsFree Embedded Banner -->
+              <div style="margin: 12px 14px; background: #e8f5e9; border-radius: 10px; padding: 14px; border: 1px solid #c8e6c9;">
+                <div style="font-size: 14px; font-weight: 700; margin-bottom: 4px;">🎉 Congrats, you've earned $20 from ShipmentsFree!</div>
+                <div style="font-size: 12px; color: var(--text-secondary); margin-bottom: 10px; line-height: 1.4;">You've earned $20 cash back just for trying ShipmentsFree! Click claim $20 now for details.</div>
+                <div style="display: flex; gap: 6px;">
+                  <button class="offer-card-cta btn-claim" style="background: #2d6a4f; color: #fff; flex: 1;">Claim $20 Now</button>
+                  <button class="offer-card-cta" style="background: var(--bg-primary); color: var(--text-secondary); flex: 1; border: 1px solid var(--border);">No thanks</button>
+                </div>
+              </div>
+
+              <div style="padding: 8px 14px;">
+                <div style="display: flex; justify-content: center; gap: 24px;">
+                  <span style="font-size: 20px;">📦</span>
+                  <span style="font-size: 20px;">🔔</span>
+                  <span style="font-size: 20px;">📋</span>
+                  <span style="font-size: 20px;">⭐</span>
+                </div>
+              </div>
+
+              <div class="powered-by">Powered by disco</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-caption">Embedded banner on order tracking page</div>
+      </div>
+    </div>
+
+    <!-- ==================== MIX TAB ==================== -->
+    <div class="tab-panel" id="panel-mix">
+      <div class="section-header">
+        <h2>Disco Mix</h2>
+        <p>Enterprise retail media platform</p>
+      </div>
+
+      <!-- Segment Toggle -->
+      <div class="segment-toggle mb-16">
+        <button class="segment-btn active" data-mix="consumer">Consumer View</button>
+        <button class="segment-btn" data-mix="platform">Platform View</button>
+      </div>
+
+      <!-- ---- Consumer View ---- -->
+      <div class="mix-view" data-mixview="consumer" style="display: block;">
+
+        <!-- Stream: Direct-Sold -->
+        <div class="mix-stream" data-stream="direct" style="display: block;">
+          <div style="padding: 0 16px 8px;">
+            <span class="stream-label direct">Stream 1: Direct-Sold</span>
+            <p class="text-sm text-secondary" style="margin-top: 4px;">Your team sold this placement. You keep 85-95%.</p>
+          </div>
+          <div class="phone-wrapper">
+            <div class="phone-frame">
+              <div class="phone-content">
+                <div class="retailer-header">
+                  <span class="retailer-name">ShopElite</span>
+                  <span class="retailer-meta">ORDER CONFIRMED</span>
+                </div>
+                <div class="order-confirm">
+                  <div class="order-icon">✓</div>
+                  <div class="order-thanks">Thank you for your order!</div>
+                </div>
+                <div class="phone-divider"></div>
+
+                <div class="offer-card">
+                  <div class="offer-card-image" style="background: linear-gradient(135deg, #004977, #0066a4); color: #fff; font-size: 16px; font-weight: 800; height: 60px;">American Express</div>
+                  <div class="offer-card-body">
+                    <div style="display: inline-block; padding: 2px 6px; border-radius: 4px; background: #e3f2fd; color: #004977; font-size: 9px; font-weight: 600; margin-bottom: 6px;">PREMIUM PARTNER</div>
+                    <div class="offer-card-title">Earn 5X Membership Rewards Points</div>
+                    <div class="offer-card-desc">Apply for the Amex Gold Card and earn 5X points at restaurants and groceries.</div>
+                    <button class="offer-card-cta btn-claim" style="background: #004977; color: #fff;">Learn More</button>
+                  </div>
+                </div>
+                <div class="powered-by">Powered by ShopElite Media</div>
+              </div>
+            </div>
+          </div>
+          <div style="padding: 0 16px;">
+            <div class="stat-row">
+              <span class="stat-label">Your Revenue Share</span>
+              <span class="stat-value" style="color: var(--success);">85-95%</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-label">Sold By</span>
+              <span class="stat-value">Your Team</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stream: Marketplace -->
+        <div class="mix-stream" data-stream="marketplace" style="display: none;">
+          <div style="padding: 0 16px 8px;">
+            <span class="stream-label marketplace">Stream 2: Disco Marketplace</span>
+            <p class="text-sm text-secondary" style="margin-top: 4px;">Disco filled this impression. 50/50 revenue split.</p>
+          </div>
+          <div class="phone-wrapper">
+            <div class="phone-frame">
+              <div class="phone-content">
+                <div class="retailer-header">
+                  <span class="retailer-name">ShopElite</span>
+                  <span class="retailer-meta">ORDER CONFIRMED</span>
+                </div>
+                <div class="order-confirm">
+                  <div class="order-icon">✓</div>
+                  <div class="order-thanks">Thank you for your order!</div>
+                </div>
+                <div class="phone-divider"></div>
+
+                <div class="offer-card">
+                  <div class="offer-card-image" style="background: linear-gradient(135deg, #1a0533, #4b0082); color: #fff; font-size: 16px; font-weight: 700; height: 60px;">Paramount+</div>
+                  <div class="offer-card-body">
+                    <div style="display: inline-block; padding: 2px 6px; border-radius: 4px; background: #f3e5f5; color: #7209b7; font-size: 9px; font-weight: 600; margin-bottom: 6px;">DISCO MARKETPLACE</div>
+                    <div class="offer-card-title">Get 1 Month Free of Paramount+</div>
+                    <div class="offer-card-desc">Stream live sports, breaking news, and 40,000+ episodes of your favorite shows.</div>
+                    <button class="offer-card-cta btn-claim" style="background: #4b0082; color: #fff;">Start Streaming</button>
+                  </div>
+                </div>
+                <div class="powered-by">Powered by disco</div>
+              </div>
+            </div>
+          </div>
+          <div style="padding: 0 16px;">
+            <div class="stat-row">
+              <span class="stat-label">Your Revenue Share</span>
+              <span class="stat-value" style="color: var(--accent-mix);">50%</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-label">Sold By</span>
+              <span class="stat-value">Disco Marketplace</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Toggle Button -->
+        <div class="stream-toggle-container">
+          <button class="stream-toggle-btn">↔ Switch to Marketplace Fill</button>
+        </div>
+
+        <!-- Yield Visualization -->
+        <div style="padding: 16px; margin-top: 8px;">
+          <h3 style="margin-bottom: 4px;">Maximum Yield</h3>
+          <p class="text-sm text-secondary mb-16">No impression goes unmonetized</p>
+          <div class="yield-chart">
+            <div class="yield-bar-group">
+              <div class="yield-bar bar-animated" style="--bar-height: 140px; background: var(--accent-feed);">
+                <span class="count-up" data-value="1800" data-prefix="$" data-suffix="K">$0</span>
+              </div>
+              <div class="yield-bar-label">Direct-Sold<br><strong>85-95%</strong></div>
+            </div>
+            <div class="yield-bar-group">
+              <div class="yield-bar bar-animated" style="--bar-height: 90px; background: var(--accent-mix);">
+                <span class="count-up" data-value="750" data-prefix="$" data-suffix="K">$0</span>
+              </div>
+              <div class="yield-bar-label">Marketplace<br><strong>50/50</strong></div>
+            </div>
+            <div class="yield-bar-group">
+              <div class="yield-bar bar-animated" style="--bar-height: 170px; background: linear-gradient(180deg, var(--accent-feed), var(--accent-mix));">
+                <span class="count-up" data-value="2550" data-prefix="$" data-suffix="K">$0</span>
+              </div>
+              <div class="yield-bar-label">Total to You<br><strong>$2.55M/yr</strong></div>
+            </div>
+          </div>
+          <p class="text-xs text-secondary text-center" style="margin-top: 8px;">Example: Professional tier, $200M GMV retailer</p>
+        </div>
+      </div>
+
+      <!-- ---- Platform View ---- -->
+      <div class="mix-view" data-mixview="platform" style="display: none;">
+        <div class="dashboard">
+          <div class="dashboard-sidebar">
+            <div class="dashboard-nav-item active" data-section="campaigns">Campaigns</div>
+            <div class="dashboard-nav-item" data-section="placements">Placements</div>
+            <div class="dashboard-nav-item" data-section="reporting">Reporting</div>
+            <div class="dashboard-nav-item" data-section="settings">Settings</div>
+          </div>
+
+          <!-- Campaigns Section -->
+          <div class="dashboard-section" data-section="campaigns" style="display: block;">
+            <div class="dashboard-main">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                <h3>Campaigns</h3>
+                <button class="btn btn-sm btn-primary create-campaign-btn">+ Create</button>
+              </div>
+
+              <!-- Campaign Form (hidden by default) -->
+              <div class="dashboard-card" id="campaign-form" style="display: none;">
+                <h4 style="margin-bottom: 12px;">New Campaign</h4>
+                <div style="margin-bottom: 10px;">
+                  <label style="font-size: 11px; font-weight: 600; color: var(--text-secondary); display: block; margin-bottom: 4px;">Campaign Name</label>
+                  <div style="padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; color: var(--text-tertiary);">Enter campaign name...</div>
+                </div>
+                <div style="margin-bottom: 10px;">
+                  <label style="font-size: 11px; font-weight: 600; color: var(--text-secondary); display: block; margin-bottom: 4px;">Advertiser</label>
+                  <div style="padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; color: var(--text-tertiary);">Select advertiser...</div>
+                </div>
+                <div style="display: flex; gap: 8px; margin-bottom: 10px;">
+                  <div style="flex: 1;">
+                    <label style="font-size: 11px; font-weight: 600; color: var(--text-secondary); display: block; margin-bottom: 4px;">Start Date</label>
+                    <div style="padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; color: var(--text-tertiary);">MM/DD</div>
+                  </div>
+                  <div style="flex: 1;">
+                    <label style="font-size: 11px; font-weight: 600; color: var(--text-secondary); display: block; margin-bottom: 4px;">Budget</label>
+                    <div style="padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; color: var(--text-tertiary);">$0</div>
+                  </div>
+                </div>
+                <button class="btn btn-sm btn-primary btn-full create-campaign-btn">Create Campaign</button>
+              </div>
+
+              <!-- Campaign Table -->
+              <div class="dashboard-card">
+                <table class="dashboard-table">
+                  <thead>
+                    <tr>
+                      <th>Campaign</th>
+                      <th>Status</th>
+                      <th>Revenue</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="campaign-row" style="cursor: pointer;">
+                      <td>
+                        <div style="font-weight: 600; font-size: 12px;">AmEx Gold Card Q1</div>
+                        <div style="font-size: 10px; color: var(--text-secondary);">American Express</div>
+                      </td>
+                      <td><span class="status-badge active">Active</span></td>
+                      <td style="font-weight: 600;">$142K</td>
+                    </tr>
+                    <tr class="campaign-row" style="cursor: pointer;">
+                      <td>
+                        <div style="font-weight: 600; font-size: 12px;">Capital One Spring</div>
+                        <div style="font-size: 10px; color: var(--text-secondary);">Capital One</div>
+                      </td>
+                      <td><span class="status-badge active">Active</span></td>
+                      <td style="font-weight: 600;">$98K</td>
+                    </tr>
+                    <tr class="campaign-row" style="cursor: pointer;">
+                      <td>
+                        <div style="font-weight: 600; font-size: 12px;">Rakuten Cashback</div>
+                        <div style="font-size: 10px; color: var(--text-secondary);">Rakuten</div>
+                      </td>
+                      <td><span class="status-badge paused">Paused</span></td>
+                      <td style="font-weight: 600;">$67K</td>
+                    </tr>
+                    <tr class="campaign-row" style="cursor: pointer;">
+                      <td>
+                        <div style="font-weight: 600; font-size: 12px;">Paramount+ Holiday</div>
+                        <div style="font-size: 10px; color: var(--text-secondary);">Paramount</div>
+                      </td>
+                      <td><span class="status-badge draft">Draft</span></td>
+                      <td style="font-weight: 600;">—</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Campaign Detail (hidden) -->
+              <div class="dashboard-card" id="campaign-detail" style="display: none;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                  <h4>AmEx Gold Card Q1</h4>
+                  <span class="status-badge active">Active</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Impressions</span>
+                  <span class="stat-value">2.4M</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">CTR</span>
+                  <span class="stat-value">6.2%</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Revenue</span>
+                  <span class="stat-value" style="color: var(--success);">$142,800</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Your Share (90%)</span>
+                  <span class="stat-value" style="color: var(--success);">$128,520</span>
+                </div>
+                <!-- Chart placeholder -->
+                <div style="height: 80px; background: linear-gradient(180deg, rgba(67,97,238,0.1) 0%, rgba(67,97,238,0.02) 100%); border-radius: 8px; margin-top: 12px; position: relative; overflow: hidden;">
+                  <svg width="100%" height="100%" viewBox="0 0 300 80" preserveAspectRatio="none" style="position: absolute; bottom: 0;">
+                    <path d="M0,60 C50,45 80,55 120,35 C160,15 200,25 240,20 C270,17 290,10 300,8 L300,80 L0,80 Z" fill="rgba(67,97,238,0.15)" />
+                    <path d="M0,60 C50,45 80,55 120,35 C160,15 200,25 240,20 C270,17 290,10 300,8" fill="none" stroke="#4361ee" stroke-width="2" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Placements Section -->
+          <div class="dashboard-section" data-section="placements" style="display: none;">
+            <div class="dashboard-main">
+              <h3 style="margin-bottom: 12px;">Ad Placements</h3>
+              <div class="dashboard-card">
+                <div class="stat-row">
+                  <span class="stat-label">Order Confirmation</span>
+                  <span class="status-badge active">Live</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Order Tracking</span>
+                  <span class="status-badge active">Live</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Shipping Updates</span>
+                  <span class="status-badge paused">Coming Soon</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Delivery Notification</span>
+                  <span class="status-badge draft">Planned</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reporting Section -->
+          <div class="dashboard-section" data-section="reporting" style="display: none;">
+            <div class="dashboard-main">
+              <h3 style="margin-bottom: 12px;">Revenue Report</h3>
+              <div class="dashboard-card">
+                <div class="stat-row">
+                  <span class="stat-label">Total Revenue (YTD)</span>
+                  <span class="stat-value" style="color: var(--success);">$2.55M</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Direct-Sold</span>
+                  <span class="stat-value">$1.80M</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Marketplace</span>
+                  <span class="stat-value">$750K</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Avg RPT</span>
+                  <span class="stat-value">$0.52</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Fill Rate</span>
+                  <span class="stat-value">98.5%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Settings Section -->
+          <div class="dashboard-section" data-section="settings" style="display: none;">
+            <div class="dashboard-main">
+              <h3 style="margin-bottom: 12px;">Settings</h3>
+              <div class="dashboard-card">
+                <div class="stat-row">
+                  <span class="stat-label">White Label</span>
+                  <span style="color: var(--success); font-weight: 600;">Enabled</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Brand Safety</span>
+                  <span style="color: var(--success); font-weight: 600;">Strict</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Category Exclusions</span>
+                  <span style="font-weight: 600;">3 active</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-label">Data Sharing</span>
+                  <span style="font-weight: 600;">Disabled</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div><!-- /tab-content -->
+
+  <!-- Bottom Tab Bar -->
+  <nav class="tab-bar">
+    <button class="tab-btn active" data-tab="home">
+      <span class="tab-icon">🏠</span>
+      <span>Home</span>
+    </button>
+    <button class="tab-btn" data-tab="feed">
+      <span class="tab-icon">📱</span>
+      <span>Feed</span>
+    </button>
+    <button class="tab-btn" data-tab="beat">
+      <span class="tab-icon">🎵</span>
+      <span>Beat</span>
+    </button>
+    <button class="tab-btn" data-tab="mix">
+      <span class="tab-icon">🎛️</span>
+      <span>Mix</span>
+    </button>
+  </nav>
+
+</div><!-- /app -->
+
+<script src="js/app.js"></script>
+<script src="js/interactions.js"></script>
+<script src="js/animations.js"></script>
+
+</body>
+</html>
